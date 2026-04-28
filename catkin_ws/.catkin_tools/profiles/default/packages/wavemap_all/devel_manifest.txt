@@ -1,0 +1,2 @@
+wavemap/interfaces/ros1/wavemap_all
+/home/ci/catkin_ws/devel/.private/wavemap_all/cmake.lock /home/ci/catkin_ws/devel/./cmake.lock

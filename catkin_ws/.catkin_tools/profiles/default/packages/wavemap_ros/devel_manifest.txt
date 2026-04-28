@@ -1,0 +1,8 @@
+wavemap/interfaces/ros1/wavemap_ros
+/home/ci/catkin_ws/devel/.private/wavemap_ros/cmake.lock /home/ci/catkin_ws/devel/./cmake.lock
+/home/ci/catkin_ws/devel/.private/wavemap_ros/share/wavemap_ros/cmake/wavemap_rosConfig.cmake /home/ci/catkin_ws/devel/share/wavemap_ros/cmake/wavemap_rosConfig.cmake
+/home/ci/catkin_ws/devel/.private/wavemap_ros/share/wavemap_ros/cmake/wavemap_rosConfig-version.cmake /home/ci/catkin_ws/devel/share/wavemap_ros/cmake/wavemap_rosConfig-version.cmake
+/home/ci/catkin_ws/devel/.private/wavemap_ros/lib/libwavemap_ros.so /home/ci/catkin_ws/devel/lib/libwavemap_ros.so
+/home/ci/catkin_ws/devel/.private/wavemap_ros/lib/wavemap_ros/ros_server /home/ci/catkin_ws/devel/lib/wavemap_ros/ros_server
+/home/ci/catkin_ws/devel/.private/wavemap_ros/lib/wavemap_ros/rosbag_processor /home/ci/catkin_ws/devel/lib/wavemap_ros/rosbag_processor
+/home/ci/catkin_ws/devel/.private/wavemap_ros/lib/pkgconfig/wavemap_ros.pc /home/ci/catkin_ws/devel/lib/pkgconfig/wavemap_ros.pc

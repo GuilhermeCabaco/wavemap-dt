@@ -1,0 +1,23 @@
+{
+  "name": "ROS Noetic + Wavemap (Dev)",
+  "build": {
+    "dockerfile": "Dockerfile",
+    "context": ".."
+  },
+  "workspaceFolder": "/home/ci/catkin_ws",
+  "mounts": [
+    "source=${localWorkspaceFolder}/catkin_ws,target=/home/ci/catkin_ws,type=bind",
+    "source=/home/guilhermecabaco/Desktop/wavemap-dt/data,target=/home/ci/data,type=bind"
+  ],
+  "runArgs": [
+    "--network=host",
+    "--env=DISPLAY=${env:DISPLAY}",
+    "--volume=/tmp/.X11-unix:/tmp/.X11-unix:rw",
+    "--gpus", "all",
+    "-e", "NVIDIA_DRIVER_CAPABILITIES=all",
+    "-e", "__NV_PRIME_RENDER_OFFLOAD=1",
+    "-e", "__GLX_VENDOR_LIBRARY_NAME=nvidia"
+  ],
+  "remoteUser": "ci",
+  "postCreateCommand": "bash -lc 'mkdir -p /home/ci/catkin_ws/src && grep -qxF \"source /home/ci/catkin_ws/devel/setup.bash\" /home/ci/.bashrc || echo \"source /home/ci/catkin_ws/devel/setup.bash\" >> /home/ci/.bashrc'"
+}

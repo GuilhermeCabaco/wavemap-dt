@@ -1,0 +1,25 @@
+# ROS build folders
+build/
+devel/
+install/
+log/
+
+# Data folders - keep local only
+data/*
+!data/.gitkeep
+
+# Large mapping files
+*.bag
+*.db3
+*.pcd
+*.ply
+*.bt
+*.ot
+*.wavemap
+*.map
+
+# Editor/cache
+.vscode/
+__pycache__/
+*.pyc
+*.log
